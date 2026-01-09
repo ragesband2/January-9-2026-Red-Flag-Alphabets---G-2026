@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Flag Alphabets - G 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            color: #e94560;
+            text-shadow: 0 0 10px rgba(233, 69, 96, 0.7);
+            margin-bottom: 10px;
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px rgba(233, 69, 96, 0.7);
+            }
+            to {
+                text-shadow: 0 0 20px rgba(233, 69, 96, 0.9), 0 0 30px rgba(233, 69, 96, 0.5);
+            }
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            color: #f5f5f5;
+            margin-bottom: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 30px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        th {
+            background-color: rgba(233, 69, 96, 0.3);
+            font-size: 1.2rem;
+        }
+        
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        
+        .word-cell {
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .word-cell:hover {
+            color: #e94560;
+            transform: translateX(5px);
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .image-box {
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 10px;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+        }
+        
+        .image-box:hover img {
+            filter: hue-rotate(90deg) saturate(150%);
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(233, 69, 96, 0.7);
+        }
+        
+        .instructions {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.2rem;
+            color: #f5f5f5;
+            background-color: rgba(233, 69, 96, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .speaking-indicator {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgba(233, 69, 96, 0.8);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: none;
+            animation: pulse 1s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Red Flag Alphabets</h1>
+        <div class="subtitle">G - 2026 Edition</div>
+    </header>
+    
+    <div class="container">
+        <div class="instructions">
+            I-click ang mga salita upang marinig ang boses na nagsasalita nito (lalaki at babae alternately)
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bilang</th>
+                        <th>Red Flag Word</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td class="word-cell" data-voice="male">Gago</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td class="word-cell" data-voice="female">Ginawa nyakong tanga</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td class="word-cell" data-voice="male">Galit si third party kay ex</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td class="word-cell" data-voice="female">Ghosting</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td class="word-cell" data-voice="male">Gaslighting</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td class="word-cell" data-voice="female">Gutay</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td class="word-cell" data-voice="male">Game Over</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td class="word-cell" data-voice="female">Go</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td class="word-cell" data-voice="male">Give up</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td class="word-cell" data-voice="female">Gamit ka lang wasak na</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td class="word-cell" data-voice="male">Grieve</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td class="word-cell" data-voice="female">Get out</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td class="word-cell" data-voice="male">Gusto nya maging ahas sya</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td class="word-cell" data-voice="female">Gastos</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td class="word-cell" data-voice="male">Gago ego sira</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td class="word-cell" data-voice="female">Gago ang dumb</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td class="word-cell" data-voice="male">Gusto isolate ex kasi may iba</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td class="word-cell" data-voice="female">Gago huwag hanapin kasi may 3rd party</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td class="word-cell" data-voice="male">Going treason</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td class="word-cell" data-voice="female">Greedy o sakim puro ex na lang</td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td class="word-cell" data-voice="male">Gulo walang pagpapakumbaba</td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td class="word-cell" data-voice="female">Gawing tanga hindi ka bida</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="image-container">
+            <div class="image-box">
+                <img src="https://picsum.photos/seed/redflag1/200/200.jpg" alt="Red Flag Image 1">
+            </div>
+            <div class="image-box">
+                <img src="https://picsum.photos/seed/redflag2/200/200.jpg" alt="Red Flag Image 2">
+            </div>
+            <div class="image-box">
+                <img src="https://picsum.photos/seed/redflag3/200/200.jpg" alt="Red Flag Image 3">
+            </div>
+            <div class="image-box">
+                <img src="https://picsum.photos/seed/redflag4/200/200.jpg" alt="Red Flag Image 4">
+            </div>
+        </div>
+    </div>
+    
+    <div class="speaking-indicator" id="speakingIndicator">
+        <span id="voiceType">Nagsasalita...</span>
+    </div>
+    
+    <footer>
+        <p>© 2026 Red Flag Alphabets - G Edition</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if browser supports speech synthesis
+            if ('speechSynthesis' in window) {
+                const wordCells = document.querySelectorAll('.word-cell');
+                const speakingIndicator = document.getElementById('speakingIndicator');
+                const voiceType = document.getElementById('voiceType');
+                
+                wordCells.forEach(cell => {
+                    cell.addEventListener('click', function() {
+                        const text = this.textContent;
+                        const voiceGender = this.getAttribute('data-voice');
+                        
+                        // Cancel any ongoing speech
+                        window.speechSynthesis.cancel();
+                        
+                        // Create a new speech synthesis utterance
+                        const utterance = new SpeechSynthesisUtterance(text);
+                        
+                        // Set language to Filipino
+                        utterance.lang = 'tl-PH';
+                        
+                        // Set voice based on gender attribute
+                        const voices = window.speechSynthesis.getVoices();
+                        
+                        // Wait for voices to be loaded
+                        if (voices.length === 0) {
+                            window.speechSynthesis.onvoiceschanged = function() {
+                                setVoiceAndSpeak();
+                            };
+                        } else {
+                            setVoiceAndSpeak();
+                        }
+                        
+                        function setVoiceAndSpeak() {
+                            const updatedVoices = window.speechSynthesis.getVoices();
+                            
+                            // Try to find a Filipino voice
+                            let selectedVoice = updatedVoices.find(voice => voice.lang.includes('tl') || voice.lang.includes('fil'));
+                            
+                            // If no Filipino voice, try to find English voice
+                            if (!selectedVoice) {
+                                selectedVoice = updatedVoices.find(voice => voice.lang.includes('en'));
+                            }
+                            
+                            // Set voice based on gender if possible
+                            if (voiceGender === 'male') {
+                                const maleVoice = updatedVoices.find(voice => 
+                                    voice.name.includes('Male') || voice.name.includes('male')
+                                );
+                                if (maleVoice) selectedVoice = maleVoice;
+                                voiceType.textContent = 'Lalaki ang nagsasalita...';
+                            } else {
+                                const femaleVoice = updatedVoices.find(voice => 
+                                    voice.name.includes('Female') || voice.name.includes('female')
+                                );
+                                if (femaleVoice) selectedVoice = femaleVoice;
+                                voiceType.textContent = 'Babae ang nagsasalita...';
+                            }
+                            
+                            if (selectedVoice) {
+                                utterance.voice = selectedVoice;
+                            }
+                            
+                            // Show speaking indicator
+                            speakingIndicator.style.display = 'block';
+                            
+                            // Speak the text
+                            window.speechSynthesis.speak(utterance);
+                            
+                            // Hide speaking indicator when done
+                            utterance.onend = function() {
+                                speakingIndicator.style.display = 'none';
+                            };
+                        }
+                    });
+                });
+                
+                // Load voices immediately if available
+                if (window.speechSynthesis.getVoices().length > 0) {
+                    // Voices are already loaded
+                } else {
+                    // Wait for voices to be loaded
+                    window.speechSynthesis.onvoiceschanged = function() {
+                        // Voices are now loaded
+                    };
+                }
+            } else {
+                console.log('Speech synthesis not supported');
+                alert('Ang iyong browser ay hindi suportado ang text-to-speech feature. Subukan ang ibang browser.');
+            }
+        });
+    </script>
+</body>
+</html>
